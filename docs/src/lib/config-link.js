@@ -1,6 +1,6 @@
 // Config Builder links carry the selection in the hash, e.g. /config-builder/#WPFInstall7zip,WPFTweaksTelemetry.
 export function configLink(keys) {
-	return `/config-builder/#${keys.join(',')}`;
+	return `${import.meta.env.BASE_URL}config-builder/#${keys.join(',')}`;
 }
 
 // Starlight puts heading ids in the hash too, so anything that isn't a list of WPF keys is left alone.
