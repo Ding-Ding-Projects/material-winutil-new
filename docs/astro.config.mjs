@@ -8,7 +8,8 @@ import { mermaidPlugin } from './src/lib/mermaid-plugin.js';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://winutil.christitus.com/',
+	site: 'https://ding-ding-projects.github.io/material-winutil-new/',
+	base: '/material-winutil-new',
 	markdown: {
 		processor: satteri({ hastPlugins: [mermaidPlugin] }),
 	},
@@ -20,12 +21,12 @@ export default defineConfig({
 				src: './src/assets/branding/navlogo.png',
 				replacesTitle: true,
 			},
-			favicon: '/favicon.svg',
+			favicon: '/material-winutil-new/favicon.svg',
 			head: [
-				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://winutil.christitus.com/social-preview.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://ding-ding-projects.github.io/material-winutil-new/social-preview.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
-				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://winutil.christitus.com/social-preview.png' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://ding-ding-projects.github.io/material-winutil-new/social-preview.png' } },
 			],
 			social: [
 				{ icon: 'github', label: 'GitHub', href: 'https://github.com/ChrisTitusTech/winutil' },
