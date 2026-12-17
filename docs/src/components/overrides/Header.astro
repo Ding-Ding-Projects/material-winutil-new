@@ -11,28 +11,30 @@ import '../../styles/docs-ui.css';
 
 // Pages with a sidebar already have the sidebar menu button, so only splash pages need SiteNav's.
 const { hasSidebar } = Astro.locals.starlightRoute;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const internal = (href) => `${base}${href}`;
 
 const navGroups = [
 	{
 		label: 'Documentation',
 		links: [
-			{ label: 'User Guides', href: '/guides/' },
-			{ label: 'Contribution Guides', href: '/contributing/' },
-			{ label: 'Code Reference', href: '/code-reference/architecture/' },
+			{ label: 'User Guides', href: internal('/guides/') },
+			{ label: 'Contribution Guides', href: internal('/contributing/') },
+			{ label: 'Code Reference', href: internal('/code-reference/architecture/') },
 		],
 	},
 	{
 		label: 'Tools',
 		links: [
-			{ label: 'Config Builder', href: '/config-builder/' },
-			{ label: 'Tweak Explorer', href: '/tweak-explorer/' },
+			{ label: 'Config Builder', href: internal('/config-builder/') },
+			{ label: 'Tweak Explorer', href: internal('/tweak-explorer/') },
 		],
 	},
 	{
 		label: 'Help',
 		links: [
-			{ label: 'FAQ', href: '/faq/' },
-			{ label: 'Known Issues', href: '/knownissues/' },
+			{ label: 'FAQ', href: internal('/faq/') },
+			{ label: 'Known Issues', href: internal('/knownissues/') },
 			{ label: siteLinks.forums.label, href: siteLinks.forums.href, external: true },
 		],
 	},
