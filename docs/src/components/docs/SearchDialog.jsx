@@ -2,7 +2,8 @@
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 
-const BUNDLE = '/pagefind/pagefind.js';
+const BASE = import.meta.env.BASE_URL;
+const BUNDLE = `${BASE}pagefind/pagefind.js`;
 const MAX_PAGES = 8;
 const MAX_SECTIONS = 3;
 
@@ -23,7 +24,7 @@ function loadPagefind() {
 				})
 			)
 			.then(async (pagefind) => {
-				await pagefind.options({ baseUrl: '/' });
+				await pagefind.options({ baseUrl: BASE });
 				pagefind.init();
 				return pagefind;
 			});
@@ -214,7 +215,6 @@ export default function SearchDialog() {
 						{listed && (
 							<ul
 								id="docs-search-results"
-								className="docs-search-results"
 								role="listbox"
 								ref={listRef}
 								inert={stale}
