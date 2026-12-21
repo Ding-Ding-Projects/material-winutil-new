@@ -89,3 +89,9 @@ These are the sponsors that help keep this project alive with monthly contributi
 [![Contributors](https://contrib.rocks/image?repo=ChrisTitusTech/winutil)](https://github.com/ChrisTitusTech/winutil/graphs/contributors)
 
 Thanks to everyone who has contributed time and effort to this project. Keep rocking 🍻
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
